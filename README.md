@@ -18,7 +18,7 @@ Hands-on experience in **microservices, event-driven architecture, high-load fin
   - Take part in architecture decisions, code review, on-call duty and mentoring
 
 - **Sberbank (AS CC project)** — worked on cash-flow management system for cash centers
-  - Migrated **80+ TB Oracle DB → Sharded PostgreSQL** with optimized queries
+  - Was in small migration team for **80+ TB Oracle DB → Sharded PostgreSQL** 
   - Built Kafka-based external integration for instant electronic refunds
   - Improved DevOps pipelines (Istio abstractions, Jenkins automation)
   - Stack: **Java, Spring Boot 3, Kafka, ArtemisMQ, PostgreSQL, BitBucket, Jenkins, Istio**
